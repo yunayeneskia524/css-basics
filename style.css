@@ -1,0 +1,120 @@
+body {
+    background-color: lightblue;
+}
+
+h1 {
+    color: darkblue;
+    text-align: center;
+}
+
+.container1 {
+    width: 300px;
+    height: 150px;
+
+    padding:  20px;          /*Jarak dalam */
+    margin: 30px;           /* Jarak luar */
+
+    border: 3px solid black; /* Garis tepi */
+
+    background-color: greenyellow;
+}
+
+.container2 {
+    display: flex;
+
+    flex-direction: column; /* bisa row atau column */
+    justify-content: center; /* posisi horizontal */
+    align-items: center; /* posisi vertikal */
+
+    height: 300px;
+    border: 2px solid black;
+    background-color: grey;
+}
+
+.item {
+    background-color: lightblue;
+    padding: 20px;
+    margin: 10px;
+}
+
+.form-container {
+    width: 300px;
+    margin: 50px auto;
+    font-family: Arial, sans-serif;
+}
+
+/* Label */
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* Input Field */
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+
+    background-color: blue;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    cursor: pointer;
+}
+
+/* Efek hover tombol */
+button:hover {
+    background-color: darkblue;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Header */
+header {
+    background-color: blue;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+/* Konten utama */
+main {
+    flex: 1; /* supaya isi memenuhi layar */
+    padding: 20px;
+    background-color: #f4f4f4;
+}
+
+/* Section */
+.content {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Footer */
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
